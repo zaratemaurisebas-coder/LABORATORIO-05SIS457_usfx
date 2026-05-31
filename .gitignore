@@ -1,0 +1,13 @@
+@"
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.suo
+*.user
+*.log
+"@ | Out-File -Encoding utf8 .gitignore
